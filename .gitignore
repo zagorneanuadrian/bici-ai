@@ -1,0 +1,12 @@
+# Rust build artifacts
+/target/
+
+# Local release copy (publish binaries via GitHub Releases instead)
+/BiciAI.exe
+
+# IDE & OS files
+.vscode/
+.idea/
+*.pdb
+Thumbs.db
+.DS_Store
